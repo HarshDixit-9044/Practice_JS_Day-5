@@ -58,3 +58,63 @@ for(let i=1;i<=100;i++){
         break;
     }
 }
+
+function fnc(val1,val2){
+    console.log(val1+val2);
+}
+
+fnc(2,3)
+
+let exp=function(){
+    console.log("Hello");
+}
+exp()
+
+let arraow=(v1,v2)=>{
+    console.log(v1+v2);
+}
+arraow(2,30);
+
+let fcf=function(val){
+    val();
+}
+
+fcf(function(){
+    console.log("Hello");
+})
+
+function hof(val){
+ val();
+}
+
+hof(function(){
+    console.log("Hey")
+})
+
+function hofr(){
+    return function(){
+        console.log("WHat HAppend!");
+    }
+}
+
+hofr()()
+
+function closers(){
+        let a=12;
+    return function (){
+        console.log(a);
+    }
+}
+
+closers()();
+
+function getScore(...score){
+        let total=0
+    score.forEach((val)=>{
+        total=total+val;
+    })
+    return total
+
+}
+
+console.log(getScore(55,60,40,45))
